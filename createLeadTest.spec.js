@@ -6,7 +6,7 @@ test('Create Lead', async ({ page }) => {
 
 
 await page.locator('#username').fill('democsr2');
-await page.locator('#password').fill('crmsfa');
+await page.locator('#password').fill(process.env.LEAFTAPS_PASSWORD);
 await page.locator('.decorativeSubmit').click();
 
 await page.locator('a:has-text("CRM/SFA")').click();
